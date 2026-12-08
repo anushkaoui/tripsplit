@@ -1,0 +1,23 @@
+:root{--lilac:#e9defa;--butter:#fff3c4;--sky:#d9ecff;--blush:#ffdfe9;--cream:#fffaf0;--ink:#3b3355;--soft:#7a7194;--line:#e4dcf3}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Nunito','Segoe UI',system-ui,sans-serif;color:var(--ink);min-height:100vh;
+background:radial-gradient(circle at 10% 0%,var(--lilac),transparent 40%),radial-gradient(circle at 95% 10%,var(--blush),transparent 35%),radial-gradient(circle at 50% 100%,var(--sky),transparent 40%),var(--cream)}
+.wrap{max-width:760px;margin:0 auto;padding:20px 16px 80px}
+h1{font-size:2rem;margin:.2em 0}h2{margin:.2em 0 .6em;font-size:1.15rem}
+.card{background:#fff;border:2px solid var(--line);border-radius:22px;padding:16px;margin:14px 0;box-shadow:0 6px 18px #b9a8e61f;animation:up .45s ease both}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+input,select{font:inherit;color:var(--ink);padding:10px 12px;border:2px solid var(--line);border-radius:14px;background:var(--cream);min-width:0;flex:1}
+input:focus,select:focus{outline:none;border-color:#c3a9f2}
+button{font:inherit;font-weight:700;color:var(--ink);background:var(--lilac);border:2px solid #d3c1f5;border-radius:14px;padding:9px 14px;cursor:pointer;transition:transform .15s}
+button:hover{transform:translateY(-2px) rotate(-1deg)}button.pri{background:var(--butter);border-color:#f3dd8a}
+button.ghost{background:#fff;border-color:var(--line)}
+.tabs{display:flex;gap:8px;margin:12px 0}.tabs button{flex:1}.tabs .on{background:var(--blush);border-color:#f5b9cf}
+.chip{padding:6px 12px;border-radius:999px;background:var(--sky);font-weight:700;font-size:.85rem;cursor:pointer;border:2px solid transparent}
+.chip.on{background:var(--lilac);border-color:#c3a9f2}.chip.off{opacity:.5}
+.stop{display:flex;gap:10px;align-items:center;padding:10px;border-radius:16px;background:var(--cream)}
+.dot{width:14px;height:14px;border-radius:50%;background:#c3a9f2;flex:none}
+.leg{margin:2px 0 2px 5px;padding-left:18px;border-left:3px dashed #c9bdeb}
+.pos{color:#2f8a5b;font-weight:800}.neg{color:#c25a7e;font-weight:800}.muted{color:var(--soft);font-size:.9rem}
+.float{display:inline-block;animation:fl 3s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-6px) rotate(6deg)}}@keyframes up{from{opacity:0;transform:translateY(10px)}}
+@media(max-width:520px){.row>*{flex:1 1 100%}}
